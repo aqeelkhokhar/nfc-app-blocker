@@ -40,4 +40,4 @@ The iOS Screen Time features need a device and the Family Controls entitlement. 
 
 ## Author
 
-Built by [Aqeel Ahmad](https://github.com/aqeelkhokhar), Senior Mobile Engineer. Native module work in React Native is something I do for clients. Portfolio https://aqeelahmad.dev/
+Built by [Aqeel Ahmad](https://github.com/aqeelkhokhar), Senior Mobile Engineer. Native module work in React Native is something I do for clients. Portfolio https://aqeelahmad.dev/?ref=github
